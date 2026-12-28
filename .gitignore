@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.aws/
+*.key
+*.pem
+*.p12
+*.pfx
+.venv/
+__pycache__/
+node_modules/
+.svelte-kit/
+frontend/build/
+test-results/
+playwright-report/
+result
